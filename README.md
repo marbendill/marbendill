@@ -18,7 +18,7 @@ Every how-to video on our YouTube channel comes with a lab you can rebuild on yo
 
 | Repository | What's inside |
 |---|---|
-| [how-to-lab](https://github.com/marbendill/how-to-lab) | Step-by-step labs for the how-to videos, written for beginners. Episode 2: prompt injection against a local AI email assistant. |
+| [how-to-lab](https://github.com/marbendill/how-to-lab) | Step-by-step labs for the how-to videos, written for beginners.<br><br>**Episode 2:** [prompt injection](https://github.com/marbendill/how-to-lab/tree/main/prompt_injection) against a local AI email assistant.<br>**Episode 3:** [a free hacking lab](https://github.com/marbendill/how-to-lab/tree/main/hacking_lab) of four virtual machines that can't touch your home network.<br>**Episode 4:** [your first 10 Linux shell commands](https://github.com/marbendill/how-to-lab/tree/main/linux_shell) on an isolated Ubuntu server.<br>**Episode 5:** [Linux files, commands and a sneaky `ls` alias](https://github.com/marbendill/how-to-lab/tree/main/ls_alias) that hides a file. |
 
 Use these labs only on computers you own.
 
