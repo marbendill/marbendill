@@ -19,6 +19,7 @@ Every how-to video on our YouTube channel comes with a lab you can rebuild on yo
 | Repository | What's inside |
 |---|---|
 | [how-to-lab](https://github.com/marbendill/how-to-lab) | Step-by-step labs for the how-to videos, written for beginners.<br><br>[Prompt injection](https://github.com/marbendill/how-to-lab/tree/main/prompt_injection) against a local AI email assistant.<br>[A free hacking lab](https://github.com/marbendill/how-to-lab/tree/main/hacking_lab) of four virtual machines that can't touch your home network.<br>[Your first 10 Linux shell commands](https://github.com/marbendill/how-to-lab/tree/main/linux_shell) on an isolated Ubuntu server.<br>[Linux files, commands and a sneaky `ls` alias](https://github.com/marbendill/how-to-lab/tree/main/ls_alias) that hides a file. |
+| [HumanBehaviorsPrivacy_Labs](https://github.com/marbendill/HumanBehaviorsPrivacy_Labs) | Step-by-step labs on human behavior and online privacy, written for beginners.<br><br>[The tracker lab](https://github.com/marbendill/HumanBehaviorsPrivacy_Labs/tree/main/tracker_lab): watch what a tracker on two practice websites learns about you, then turn blocking on and see what still gets through. |
 
 Use these labs only on computers you own.
 
